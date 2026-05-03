@@ -1,11 +1,44 @@
+# Core
 Flask==3.0.3
 Flask-SocketIO==5.3.6
 flask-cors==4.0.0
+python-socketio==5.11.0
+
+# System
 pyautogui==0.9.54
 psutil==5.9.8
+pyperclip==1.8.2
+pyttsx3==2.90
+pywin32==306
+
+# MongoDB Atlas
+pymongo==4.7.2
+dnspython==2.6.1
+
+# Sentiment
 vaderSentiment==3.3.2
+
+# OCR
 mss==9.0.1
 easyocr==1.7.1
-pyttsx3==2.90
-pyperclip==1.8.2
-python-socketio==5.11.0
+
+# Face lock + Screen Privacy
+opencv-python==4.9.0.80
+
+# Keystroke monitoring
+pynput==1.7.6
+
+# HTTP (phone bridge, ntfy, location)
+requests==2.31.0
+
+# Telegram Bot (remote control from anywhere)
+python-telegram-bot==22.7
+
+# Meeting transcription (install manually — large download):
+# pip install openai-whisper sounddevice soundfile
+
+# Local LLM smart replies (install Ollama from https://ollama.ai):
+# ollama pull llama3
+
+# Cloudflare Tunnel (download cloudflared.exe separately):
+# https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/downloads/

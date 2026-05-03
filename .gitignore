@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environment
+backend/venv/
+venv/
+env/
+.env
+
+# Secrets — NEVER commit these
+*.env
+.env.local
+.env.production
+backend/start.ps1
+
+# Database files
+backend/omnisense.db
+backend/window_layouts.json
+backend/reports/
+
+# Temp files
+backend/temp_ocr.png
+temp_ocr.png
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
